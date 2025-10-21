@@ -11,6 +11,8 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BlazeDapper.MODELS", "Blaze
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BlazeDapper.COMPONENTS", "BlazeDapper.COMPONENTS\BlazeDapper.COMPONENTS.csproj", "{71C9C192-7DD2-4F08-BC0A-039DF345ED1E}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NuBlazeDapper.API", "NuBlazeDapper.API\NuBlazeDapper.API.csproj", "{E5BB2B54-0BA4-BF77-A216-5BA56D78AF43}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -33,6 +35,10 @@ Global
 		{71C9C192-7DD2-4F08-BC0A-039DF345ED1E}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{71C9C192-7DD2-4F08-BC0A-039DF345ED1E}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{71C9C192-7DD2-4F08-BC0A-039DF345ED1E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E5BB2B54-0BA4-BF77-A216-5BA56D78AF43}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E5BB2B54-0BA4-BF77-A216-5BA56D78AF43}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E5BB2B54-0BA4-BF77-A216-5BA56D78AF43}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E5BB2B54-0BA4-BF77-A216-5BA56D78AF43}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

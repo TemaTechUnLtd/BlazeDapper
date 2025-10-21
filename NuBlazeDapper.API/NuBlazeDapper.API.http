@@ -1,0 +1,6 @@
+@NuBlazeDapper.API_HostAddress = http://localhost:5133
+
+GET {{NuBlazeDapper.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
